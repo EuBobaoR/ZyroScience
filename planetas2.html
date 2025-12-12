@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZyroScience — Planetas Anões</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0f1f;
+      color: #e8f4ff;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      color: #00eaff;
+    }
+
+    .grid {
+      display: grid;
+      padding: 20px;
+      gap: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card {
+      background: #132041;
+      border: 1px solid #1e2a4d;
+      border-radius: 8px;
+      padding: 10px;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+
+    .card h3 {
+      margin: 10px 0 5px;
+      color: #d7faff;
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 6px;
+      transition: transform 0.4s ease, border-radius 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.15);
+      border-radius: 0;
+      width: 100%;
+      height: auto;
+      transition-duration: 3s;
+    }
+
+
+    .meta {
+      font-size: 13px;
+      color: #8ea0c8;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #cfdcf7;
+    }
+
+    ::-webkit-scrollbar {
+      width: 20px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #030511;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #00eaff, #8a4bff);
+      border-radius: 12px;
+    }
+
+    -webkit-scrollbar-thumb:hover {
+      background: linear-gradient(180deg, #00b7d4, #6a38d6);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Principais Planetas Anões</h1>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/27/b4/b8/27b4b83ccd63cb69780057a6104009fe.jpg" class="foto">
+      <h3>Plutão</h3>
+      <p class="meta">Cinturão de Kuiper </p>
+      <p class="desc">Antigo nono planeta, com cinco luas e superfície de gelo. Revelado pela sonda New Horizons.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/38/01/ad/3801adb858e7e508dbc74e2a31171d60.jpg">
+      <h3>Éris</h3>
+      <p class="meta">Disco Disperso </p>
+      <p class="desc">Mais massivo que Plutão. Sua descoberta motivou a criação do termo "planeta anão".</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/66/ad/83/66ad83aaeebea2ad193a0177c21ae4ed.jpg">
+      <h3>Ceres</h3>
+      <p class="meta">Cinturão de Asteroides </p>
+      <p class="desc">Estudado pela sonda Dawn, pode ter água salgada sob sua crosta.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/58/71/ad/5871add3d5b122badbb3214a12ea0897.jpg">
+      <h3>Haumea</h3>
+      <p class="meta">Cinturão de Kuiper • Forma elíptica</p>
+      <p class="desc">Gira rapidamente (4h) e tem formato alongado, além de dois satélites.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/2a/2f/03/2a2f032e150c00bb9f848768da703614.jpg">
+      <h3>Makemake</h3>
+      <p class="meta">Cinturão de Kuiper </p>
+      <p class="desc">Superfície avermelhada com gelo de metano e pequena lua descoberta em 2015.</p>
+    </div>
+
+  </div>
+
+</body>
+
+</html>

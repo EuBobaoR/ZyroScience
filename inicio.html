@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        background-color: #A9CFE5;
+        overflow-x: hidden;
+    }
+
+    .texto {
+        font-size: 26px;
+        font-size: tahoma;
+        text-align: center;
+        color: #12577B;
+        font-weight: 600;
+        background-color: rgb(103, 157, 189);
+        border-radius: 12px;
+        padding: 20px;
+        margin-top: 5px;
+    }
+
+    h1 {
+        font-size: 45px;
+        text-align: center;
+        font-family: tahoma;
+        color: #021B33;
+    }
+
+    h2 {
+        font-family: Tahoma;
+        text-align: center;
+        font-size: 21px;
+        font-weight: 600;
+        margin-top: 0;
+        margin: 0;
+    }
+
+    p {
+        margin-top: 0;
+        margin: 0;
+        font-family: Verdana;
+        text-align: center;
+        font-size: 13px;
+        padding-left: 5px;
+        padding-right: 5px;
+    }
+
+    .card img {
+        width: 220px;
+        height: auto;
+        object-fit: cover;
+        margin: 6;
+        border-radius: 10px;
+    }
+
+    .card {
+        background: rgb(103, 157, 189);
+        border-radius: 10px;
+        float: left;
+        width: 220px;
+        padding: 6px;
+        margin: 13px;
+        height: auto;
+    }
+
+    .card:hover {
+        transform: scale(1.10);
+        transition-duration: 1s;
+    }
+
+    a {
+        color: #12577B;
+        font-weight: 0;
+        font-family: verdana;
+        font-size: 20px;
+    }
+
+    a:hover {
+        color: #021B33;
+        font-size: 21px;
+        transition-duration: 0.5s;
+
+    }
+
+    .tudo {
+        display: flex;
+        justify-content: space-between;
+        gap: 5px;
+        padding: 5px;
+    }
+
+    ::-webkit-scrollbar {
+        width: 25px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #030511;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #00eaff, #8a4bff);
+        border-radius: 12px;
+    }
+
+    -webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #00b7d4, #6a38d6);
+    }
+
+    .popup {
+        position: relative;
+        display: inline-block;
+        padding: 10px 18px;
+        background: #9327fd;
+        color: #fff;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 22px;
+        margin: 20px;
+        margin-top: 48px;
+    }
+
+
+    .popup-box {
+        position: absolute;
+        top: 50%;
+        left: 0;
+        width: 910px;
+        height: auto;
+        transform: translate(-110%, -50%);
+        background: #1c2541;
+        color: #00eaff;
+        padding: 10px 14px;
+        border-radius: 10px;
+        white-space: nowrap;
+        opacity: 0;
+        transition: all 0.35s ease;
+        text-align: justify;
+        font-size: 18px;
+        font-family: monospace;
+    }
+
+    .popup:hover {
+        color: #00eaff;
+        background-color: #5b0bac;
+    }
+
+    .popup:hover .popup-box {
+        transform: translate(17%, -50%);
+        opacity: 1;
+        transition-duration: 3s;
+    }
+</style>
+
+<body>
+
+    <div>
+        <h1>
+            Veja Também
+        </h1>
+    </div>
+    <div class="tudo">
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/1f/ef/22/1fef229b12c7928e9b8b79f9fa35e100.jpg" alt="">
+            <h2>
+                Planetas<br>
+            </h2>
+            <p>Sobre os planetas são corpos celestes que orbitam o Sol e possuem massa suficiente para
+                manter uma forma quase esférica devido à sua própria gravidade.<br><br><br>
+                <a href="planetas.html">Clique aqui!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/4b/59/7c/4b597c132730d7d4b6e5ca6168cdf4d2.jpg" alt="">
+            <h2>
+                Física
+            </h2>
+            <p>A Física é a ciência que estuda os fenômenos naturais e as leis que regem o movimento,
+                a energia e a matéria, buscando explicar como o universo funciona.<br><br><br>
+                <a href="fisica1.html">Clique aqui!</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://i.pinimg.com/1200x/01/6c/3a/016c3abb0772bf211cd97f3a0c315935.jpg" alt="">
+            <h2>
+                Química
+            </h2>
+            <p>A química estuda a matéria, suas propriedades, transformações e como as
+                substâncias interagem entre si.Explica reações e permite criar novos
+                compostos úteis para a tecnologia, saúde e o cotidiano.<br>
+                <a href="quimica1.html">Clique aqui!</a>
+            </p>
+        </div>
+
+
+        <div class="card">
+            <img src="https://i.pinimg.com/736x/a5/e9/a5/a5e9a5f06d8b8c545f872ae108ba0f11.jpg" alt="">
+            <h2>
+                Curiosidades
+            </h2>
+            <p>A ciência está repleta de descobertas intrigantes que desafiam nossa compreensão.
+                A Cada nova pesquisa revela mistérios que mostram o
+                quão vasto e inesperado é o universo.<br><br>
+                <a href="curiosidades.html">Clique aqui!</a>
+            </p>
+        </div>
+    </div>
+    <div class="popup">
+        Passe o Mouse
+
+        <div class="popup-box">
+            A ciência é a força que move a humanidade rumo ao desconhecido, revelando mistérios que <br>
+            antes pareciam inalcançáveis. Ela transforma curiosidade em conhecimento, dúvidas em <br>
+            descobertas
+            e ideias em progresso. Cada teoria, cada experimento e cada observação amplia<br> nossa
+            visão sobre o universo e sobre nós mesmos. A ciência não é apenas um conjunto de fatos
+            é uma forma de pensar,
+            questionar e buscar respostas com coragem e racionalidade.
+            <br><br>
+            Como disse o físico Albert Einstein:
+            “A mente que se abre a uma nova ideia jamais voltará ao <br>seu tamanho original.”
+        </div>
+    </div>
+    <br><br><br>
+</body>
+
+</html>

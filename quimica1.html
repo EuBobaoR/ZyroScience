@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>quimica</title>
+</head>
+<style>
+    body {
+        background-color: #0a0f25;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+
+    }
+
+    .card {
+        background-color: beige;
+        padding: 15px;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        font-size: 18px;
+        text-align: center;
+        font-weight: 100;
+
+    }
+
+    p {
+        color: rgb(78, 78, 78);
+    }
+
+    h2 {
+        margin-top: 0;
+    }
+
+    .todos {
+        display: grid;
+        gap: 25px;
+        padding: 20px;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    ::-webkit-scrollbar {
+        width: 25px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #030511;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #00eaff, #8a4bff);
+        border-radius: 12px;
+    }
+
+    -webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #00b7d4, #6a38d6);
+    }
+
+    table {
+        width: 60%;
+        margin: 20px auto;
+        border-collapse: collapse;
+        font-family: Arial, sans-serif;
+        background-color: #f3f7f8;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        border: 1px solid #444;
+        text-align: center;
+    }
+
+    th {
+        background-color: #00b7d4;
+        color: white;
+    }
+
+    tr:hover {
+        background-color: #c9dcff;
+        cursor: pointer;
+    }
+
+    .num {
+        font-size: 12px;
+        color: #333;
+    }
+
+    .simbolo {
+        font-size: 20px;
+        font-weight: bold;
+    }
+</style>
+
+<body>
+    <div class="todos">
+        <div class="card">
+            <h2>Química Geral</h2>
+            <p>A química geral estuda a matéria, sua estrutura e suas transformações. Ela aborda conceitos como átomos,
+                moléculas, substâncias e misturas. É a base para compreender todos os outros ramos da química. Suas
+                ideias explicam fenômenos do cotidiano e processos industriais.</p>
+        </div>
+
+        <div class="card">
+            <h2>Química Inorgânica</h2>
+            <p>A química inorgânica analisa compostos que não possuem carbono como elemento principal. Inclui sais,
+                metais, ácidos e bases. Estuda reações simples e complexas usadas em materiais, fertilizantes e
+                medicamentos. É fundamental para diversas áreas tecnológicas.</p>
+        </div>
+
+        <div class="card">
+            <h2>Química Orgânica</h2>
+            <p>A química orgânica estuda compostos de carbono. Ela explica estruturas, funções e reações de moléculas
+                essenciais à vida. Está presente em combustíveis, plásticos, fármacos e alimentos. É uma das áreas mais
+                amplas e importantes da química moderna.</p>
+        </div>
+
+        <div class="card">
+            <h2>Fisico-Química</h2>
+            <p>A fisico-química investiga energia, calor, equilíbrio e velocidade das reações. Ela une conceitos da
+                física com a química. Explica por que reações acontecem e como controlá-las. É fundamental para
+                indústria, pesquisas e desenvolvimento tecnológico.</p>
+        </div>
+
+        <div class="card">
+            <h2>Bioquímica</h2>
+            <p>A bioquímica estuda reações químicas que ocorrem nos seres vivos. Analisa proteínas, lipídios,
+                carboidratos e DNA. Explica como o corpo obtém energia e realiza funções vitais. É essencial para
+                medicina, nutrição e biotecnologia.</p>
+        </div>
+
+        <div class="card">
+            <h2>Eletroquímica</h2>
+            <p>A eletroquímica estuda reações envolvendo transferência de elétrons. Explica pilhas, baterias, corrosão e
+                eletrólise. Permite criar fontes de energia e processos de purificação. É usada em indústrias,
+                laboratórios e no cotidiano.</p>
+        </div>
+
+        <div class="card">
+            <h2>Química Ambiental</h2>
+            <p>A química ambiental analisa substâncias e suas interações com o meio ambiente. Estuda poluição,
+                tratamento de água e impactos industriais. Ajuda na criação de soluções sustentáveis. É essencial para
+                proteger o planeta.</p>
+        </div>
+
+        <div class="card">
+            <h2>Química Analítica</h2>
+            <p>A química analítica identifica e quantifica substâncias. Utiliza métodos como titulação, cromatografia e
+                espectroscopia. Permite analisar alimentos, medicamentos e amostras ambientais. É crucial para controle
+                de qualidade.</p>
+        </div>
+
+        <div class="card">
+            <h2>Termoquímica</h2>
+            <p>A termoquímica estuda calor em reações químicas. Mostra como a energia é absorvida ou liberada. Explica
+                combustão, explosões e processos metabólicos. É aplicada em indústrias e pesquisas energéticas.</p>
+        </div>
+
+        <div class="card">
+            <h2>Química dos Materiais</h2>
+            <p>A química dos materiais analisa substâncias como polímeres, cerâmicas e ligas metálicas. Permite criar
+                materiais resistentes, leves ou condutores. Está presente em eletrônicos, construção e medicina.
+                Revoluciona tecnologias modernas.</p>
+        </div>
+
+        <div class="card">
+            <h2>Radioquímica</h2>
+            <p>A radioquímica estuda elementos radioativos e suas reações. Explica decaimento nuclear e aplicações em
+                medicina e energia. É usada em radioterapia, datação e pesquisas científicas. Uma área poderosa e
+                delicada da química.</p>
+        </div>
+
+        <div class="card">
+            <h2>Estequiometria</h2>
+            <p>A estequiometria calcula quantidades de reagentes e produtos em reações químicas. Permite prever massas,
+                volumes e proporções. É essencial para laboratórios e indústrias. Representa a base dos cálculos
+                químicos.</p>
+        </div>
+    </div>
+
+    <table>
+        <tr>
+            <th>Número Atômico</th>
+            <th>Símbolo</th>
+            <th>Nome</th>
+            <th>Massa Atômica</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td class="simbolo">H</td>
+            <td>Hidrogênio</td>
+            <td>1,008</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td class="simbolo">He</td>
+            <td>Hélio</td>
+            <td>4,0026</td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td class="simbolo">C</td>
+            <td>Carbono</td>
+            <td>12,011</td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td class="simbolo">N</td>
+            <td>Nitrogênio</td>
+            <td>14,007</td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td class="simbolo">O</td>
+            <td>Oxigênio</td>
+            <td>15,999</td>
+        </tr>
+
+        <tr>
+            <td>26</td>
+            <td class="simbolo">Fe</td>
+            <td>Ferro</td>
+            <td>55,845</td>
+        </tr>
+
+        <tr>
+            <td>79</td>
+            <td class="simbolo">Au</td>
+            <td>Ouro</td>
+            <td>196,967</td>
+        </tr>
+    </table>
+</body>
+
+</html>

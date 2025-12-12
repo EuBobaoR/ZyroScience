@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cadastro</title>
+</head>
+
+<style>
+    body {
+        background-color: #D8F2DC;
+        padding: 15%;
+        padding-top: 0%;
+    }
+
+    h1 {
+        font-size: 45px;
+        text-align: center;
+        font-family: tahoma;
+        color: #093C2D;
+        padding: 0px;
+    }
+
+    p {
+        font-size: 28px;
+        text-align: center;
+        font-family: tahoma;
+        color: #3B6654;
+        margin-top: none;
+    }
+
+    input {
+        background: none;
+        border: none;
+        outline: none;
+        border-bottom: 2px solid #093C2D;
+    }
+
+    input:hover {
+        transform: scale(1.06);
+        background-color: rgb(163, 163, 150);
+        border-radius: 8px;
+    }
+
+    .botao {
+        font-size: 18px;
+        background: none;
+        border: none;
+        outline: none;
+        border-bottom: 3px solid #093C2D;
+    }
+
+    .botao :hover {
+        transform: scale(1.30);
+        background-color: rgb(163, 163, 150);
+        border-radius: 8px;
+    }
+
+    .texto {
+        font-size: 22px;
+        font-family: tahoma;
+        text-align: center;
+        float: center;
+        margin: 20px;
+        color: #021B33;
+        font-weight: 540;
+    }
+
+    .a2 {
+        font-size: 30px;
+        text-align: center;
+        font-family: tahoma;
+        color: #3B6654;
+    }
+
+    .Escolha {
+        text-align: center;
+        padding: 4px;
+        width: 33%;
+        height: 240px;
+        border-radius: 15px;
+        background-color: #c4e7c9;
+        overflow: hidden;
+
+
+    }
+
+    .divisao {
+        background-color: #093C2D;
+        font-family: helvetica;
+        color: beige;
+        border-radius: 12px;
+    }
+
+    .a1 {
+        background-color: #093C2D;
+        color: beige;
+        border-radius: 12px;
+
+    }
+
+    select :hover {
+        transform: scale(1.07);
+        background-color: #3B6654;
+    }
+
+    option {
+        font-weight: bold;
+        font-size: 15px;
+    }
+
+    select {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        float: center;
+    }
+
+    ::-webkit-scrollbar {
+        width: 25px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background: #030511;
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background: linear-gradient(180deg, #00eaff, #8a4bff);
+        border-radius: 12px;
+    }
+
+    -webkit-scrollbar-thumb:hover {
+        background: linear-gradient(180deg, #00b7d4, #6a38d6);
+    }
+
+    .tudo {
+        background-color: #cdfad4;
+        text-align: center;
+        border: #093C2D 3px solid;
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 10px 10px 15px #093C2D;
+
+    }
+</style>
+
+<body>
+    <div class="tudo">
+        <h1>
+            Se Torne Um de Nós
+        </h1>
+        <p>
+            Crie Postagens,fique por dentro da ciência e se torne um membro nosso.
+
+        </p>
+
+        <form method="post" action="enviar.php">
+            <label for="nome" class="texto">Nome:</label>
+            <input type="text" name="nome" placeholder="Insira seu nome" id="nome" size="18" maxlength="35" required>
+
+            <label for="idade" class="texto">Data de Nascimento:</label>
+            <input type="text" name="idade" placeholder="Data de Nascimento" id="idade" required>
+
+            <label class="texto">Email para Contato:</label>
+            <input type="email" name="email" placeholder="email@exemplo.com" required>
+
+            <label class="texto">Telefone:</label>
+            <input type="tel" name="telefone" placeholder="(99) 9 9999-9999" required>
+
+
+            <br>
+            <center>
+                <span class="a2"> Escolha com Sua Preferência </span><br>
+                <label for="Conteudo" class="texto">Conteudo Favorito</label> <BR />
+                <select name="area" SIZE="4" class="Escolha">
+                    <option selected disabled value="" class="a1">Selecione</option>
+                    <option value="Fisica">Física</option>
+                    <option value="Quimica">Química</option>
+                    <option value="Biologia">Biologia</option>
+                    <option value="Curiosidades">Curiosidades</option>
+                    <option value="estudos">Estudos</option>
+
+                </select>
+                <br><br>
+                <span class="a2">Nivel de Conhecimento</span>
+
+                <select name="conhecimento" SIZE="4" class="Escolha">
+                    <option selected disabled value="" class="a1">Selecione</option>
+                    <option value="C1">Apenas um Curioso(a)</option>
+                    <option value="C2">Faculdade Relacionada</option>
+                    <option value="C3">Vejo Estudos Científicos</option>
+                    <option value="C4">Descobrindo o mundo</option>
+                    <option value="C5">Não sei Dizer</option>
+                    <option value="C6">Amante da Ciência</option>
+
+                </select>
+            </center>
+            <br><br>
+            <label for="feedback" class="a2">Deixe seu feedback :</label><br>
+            <textarea id="feedback" name="feedback" rows="5" cols="30" class="Escolha"
+                placeholder="Escreva Aqui"></textarea>
+            <br><br>
+
+            <input type="submit" class="botao">
+            </input> &nbsp;&nbsp;&nbsp;&nbsp;
+            <input type="reset" value="Cancelar" class="botao">
+            <br><br><br>
+
+
+    </div>
+    </form>
+</body>
+
+</html>

@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZyroScience — Planetas</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0a0f1f;
+      color: white;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      color: #00eaff;
+    }
+
+    .todos {
+      display: grid;
+      gap: 20px;
+      padding: 20px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+
+    .card {
+      background: #0a0f25;
+      padding: 12px;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform .2s ease;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 6px;
+      transition: transform 0.4s ease, border-radius 0.3s ease;
+    }
+
+    .card:hover img {
+      transform: scale(1.15);
+      border-radius: 0;
+      width: 100%;
+      height: auto;
+      transition-duration: 3s;
+    }
+
+
+    .card h3 {
+      margin: 10px 0 4px;
+      font-size: 20px;
+      color: #b8f7ff;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14px;
+      color: #c9d5f0;
+      line-height: 1.4;
+    }
+
+    .button {
+      background-color: #9327fd;
+      color: rgb(255, 255, 255);
+      border: none;
+      padding: 6px 12px;
+      font-size: 22px;
+      cursor: pointer;
+      border-radius: 8px;
+      font-family: tahoma;
+      width: 200px;
+      display: block;
+      font-weight: 450;
+      height: auto;
+      margin: 20px;
+    }
+
+    a:link {
+      color: aliceblue;
+      text-decoration: none;
+    }
+
+    a:visited {
+      color: aliceblue;
+    }
+
+    a:hover {
+      color: aliceblue;
+      background-color: #680ec2;
+
+    }
+
+    ::-webkit-scrollbar {
+      width: 25px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #030511;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: linear-gradient(180deg, #00eaff, #8a4bff);
+      border-radius: 12px;
+    }
+
+    -webkit-scrollbar-thumb:hover {
+      background: linear-gradient(180deg, #00b7d4, #6a38d6);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Principais Planetas do Sistema Solar</h1>
+
+  <div class="todos">
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/fa/7d/33/fa7d332010601d072184aceff2a63157.jpg">
+      <h3>Mercúrio</h3>
+      <p>O menor planeta do Sistema Solar e o mais próximo do Sol.<br>
+        <a href="https://pt.wikipedia.org/wiki/Mercúrio_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/6c/e1/c1/6ce1c11e55d9177c780aa55490637dc9.jpg">
+      <h3>Vênus</h3>
+      <p>Possui atmosfera tóxica e efeito estufa extremo, sendo o planeta mais quente.<br>
+        <a href="https://pt.wikipedia.org/wiki/Vénus_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/4c/b4/39/4cb439226141cb5c0a99b2694b8d9367.jpg">
+      <h3>Terra</h3>
+      <p>O único planeta conhecido que abriga vida e possui água líquida abundante.<br>
+        <a href="https://pt.wikipedia.org/wiki/Terra" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/8d/df/83/8ddf83b8950e0c8ca6fe94b676117e0c.jpg">
+      <h3>Marte</h3>
+      <p>Chamado de planeta vermelho, é alvo de exploração em busca de vida passada.<br>
+        <a href="https://pt.wikipedia.org/wiki/Marte_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/84/20/81/842081269576eebc630352fbc96a2ff7.jpg">
+      <h3>Júpiter</h3>
+      <p>O maior planeta do Sistema Solar, com tempestades gigantes como a Grande Mancha Vermelha.<br>
+        <a href="https://pt.wikipedia.org/wiki/Júpiter_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/21/7a/35/217a357e4bf1c998293fedff04afac73.jpg">
+      <h3>Saturno</h3>
+      <p>Famoso por seus impressionantes anéis de gelo e poeira cósmica.<br>
+        <a href="https://pt.wikipedia.org/wiki/Saturno_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/1200x/ea/4a/a5/ea4aa5cb71d281f97c518bddcced798e.jpg">
+      <h3>Urano</h3>
+      <p>Gira de lado e possui atmosfera rica em gelo e metano.<br>
+        <a href="https://pt.wikipedia.org/wiki/Urano_(planeta)" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/01/bb/d1/01bbd159046615a10fe74db4a572e2ee.jpg">
+      <h3>Netuno</h3>
+      <p>Planeta distante e frio, com ventos mais rápidos do Sistema Solar.<br>
+        <a href="https://pt.wikipedia.org/wiki/Netuno" target="_blank">Wikipedia Clique Aqui</a>
+      </p>
+    </div>
+
+  </div>
+  <a href="planetas2.html" class="button" target="cont">Planetas Anões</a><br>
+</body>
+
+</html>
